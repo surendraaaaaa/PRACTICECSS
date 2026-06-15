@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            border: 0;
+            box-sizing: border-box;
+        }
+        *{
+            background-color: black;
+        }
+        .img{
+            height: 200px;
+            width: 200px;
+            border: 1px solid red;
+             margin: auto;
+             margin-bottom: 50px;
+        }
+        .txt{
+             height: 200px;
+            width: 200px;
+            border: 1px solid red;
+             margin: auto;
+             margin-bottom: 50px;
+        }
+
+
+       .img img{
+            width: 100%;
+            height: 100%;
+           
+        }
+        @media screen  and (max-width:450px){
+
+            .img img{
+                border-radius: 50%;
+
+            }
+            .img{
+                border-radius: 50%;
+            }
+            
+        }
+
+
+@media screen and (max-width:850px) and (min-width:450px) {
+
+     .img{
+            height: 200px;
+            width: 400px;
+            border: 1px solid red;
+             margin: auto;
+             margin-bottom: 50px;
+        }
+        .txt{
+             height: 200px;
+            width: 400px;
+            border: 1px solid red;
+             margin: auto;
+        }
+
+    
+        div img{
+            width: 100%;
+            height: 100%;
+           
+        }
+    
+}
+
+
+@media print  {
+    .img{
+        display: none;
+    }
+    .img img{
+        display: none;
+    }
+
+
+    
+}
+
+
+
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; text-decoration: underline; margin-top: 50px; color: white; margin-bottom: 50px;">MEDIA QUERIES</h1>
+    <div class="img">
+        
+        <img src="india's-virat-kohli-celebrates-after-hitting-four-runs-to-reach-his-century-and-win-the-match (1).jpg" alt="virat">
+    </div>
+    <div class="txt">
+        <h1 style="color: white; text-align: center;">text</h1>
+    </div>
+</body>
+</html>

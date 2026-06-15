@@ -1,0 +1,18 @@
+.pa{
+    color: aqua;
+}
+#par{
+    color: blueviolet;
+}
+h4{
+    color: aliceblue;
+}
+h5{
+    color: brown;
+}
+b, strong {
+    color: chartreuse;
+}
+*{
+    color: aquamarine;
+}
